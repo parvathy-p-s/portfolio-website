@@ -12,16 +12,16 @@ const projectsData = [
   },
   {
     id: 2,
-    title: "Portfolix_Tech Website",
-    desc: "Developed a responsive web platform for showcasing internship programs and company services using modern frontend technologies and clean UI architecture.",
+    title: "Student Management System",
+    desc: "Developed a student management web application with role-based admin and student dashboards, enabling efficient management and access to student profiles, attendance, academic marks, timetables, and examination results through a centralized interface.",
     tags: ["HTML", "CSS", "JavaScript","React"],
     githubUrl: "https://github.com",
     liveUrl: "https://parvathy-algo.github.io/Student-management-system/"
   },
   {
     id: 3,
-    title: "Engineering Mood Predictor",
-    desc: "Created a fun interactive web application that humorously predicts engineering student moods based on semester selection using dynamic UI interactions and animated content.",
+    title: "Portfolix_Tech Website",
+    desc: "Developed a responsive web platform for showcasing internship programs and company services using modern frontend technologies and clean UI architecture.",
     tags: ["JavaScript", "HTML", "CSS"],
     githubUrl: "https://github.com",
     liveUrl: "#"

@@ -17,7 +17,7 @@ function Contact() {
           <div className="contact-direct-info">
             <div className="info-item">
               <span className="info-icon">✉️</span>
-              <a href="mailto:your.email@example.com">parvathykalarikkal2005.email@example.com</a>
+              <a href="mailto:your.email@example.com">parvathykalarikkal2005@gmail.com</a>
             </div>
             <div className="info-item">
               <span className="info-icon">📍</span>

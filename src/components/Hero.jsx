@@ -19,7 +19,7 @@ function Hero() {
           </a>
           
           {/* UPDATED: Added GitHub Button right next to LinkedIn */}
-          <a href="https://github.com/Parvathy-algo" target="_blank" rel="noreferrer" className="btn-pill primary github-hero-btn">
+          <a href="https://github.com/parvathy-p-s" target="_blank" rel="noreferrer" className="btn-pill primary github-hero-btn">
             GitHub
           </a>
           

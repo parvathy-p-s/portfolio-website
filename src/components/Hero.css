@@ -196,12 +196,32 @@
 @media (max-width: 480px) {
   .badges-horizontal-row { grid-template-columns: 1fr; } /* Stack them on small mobile screens */
 }
-.github-hero-btn {
-  background: linear-gradient(135deg, #24292e 0%, #1f2327 100%) !important;
-  border-color: rgba(255, 255, 255, 0.15) !important;
+
+
+/* Hero navigation links - clean text style */
+.hero-actions .btn-pill {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #60A5FA !important;
+  padding: 0;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
 }
 
-.github-hero-btn:hover {
-  box-shadow: 0 10px 20px rgba(31, 35, 39, 0.4);
-  border-color: rgba(16, 185, 129, 0.4) !important; /* Retains your emerald accent border on hover */
+/* Hover effect */
+.hero-actions .btn-pill:hover {
+  color: #10B981 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove special GitHub styling */
+.hero-actions .github-hero-btn {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
